@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Лабы_прога_3сем/1.0.0": {
+        "runtime": {
+          "Лабы_прога_3сем.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Лабы_прога_3сем/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

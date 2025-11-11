@@ -1,0 +1,28 @@
+/Users/baben/Desktop/Лабы прога 3 сем/bin/Debug/net8.0/Лабы прога 3 сем
+/Users/baben/Desktop/Лабы прога 3 сем/bin/Debug/net8.0/Лабы прога 3 сем.deps.json
+/Users/baben/Desktop/Лабы прога 3 сем/bin/Debug/net8.0/Лабы прога 3 сем.runtimeconfig.json
+/Users/baben/Desktop/Лабы прога 3 сем/bin/Debug/net8.0/Лабы прога 3 сем.dll
+/Users/baben/Desktop/Лабы прога 3 сем/bin/Debug/net8.0/Лабы прога 3 сем.pdb
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/Лабы прога 3 сем.GeneratedMSBuildEditorConfig.editorconfig
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/Лабы прога 3 сем.AssemblyInfoInputs.cache
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/Лабы прога 3 сем.AssemblyInfo.cs
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/Лабы прога 3 сем.csproj.CoreCompileInputs.cache
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/Лабы прога 3 сем.dll
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/refint/Лабы прога 3 сем.dll
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/Лабы прога 3 сем.pdb
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/Лабы прога 3 сем.genruntimeconfig.cache
+/Users/baben/Desktop/Лабы прога 3 сем/obj/Debug/net8.0/ref/Лабы прога 3 сем.dll
+/Users/baben/Desktop/2Лаба3Сем/bin/Debug/net8.0/Лабы прога 3 сем
+/Users/baben/Desktop/2Лаба3Сем/bin/Debug/net8.0/Лабы прога 3 сем.deps.json
+/Users/baben/Desktop/2Лаба3Сем/bin/Debug/net8.0/Лабы прога 3 сем.runtimeconfig.json
+/Users/baben/Desktop/2Лаба3Сем/bin/Debug/net8.0/Лабы прога 3 сем.dll
+/Users/baben/Desktop/2Лаба3Сем/bin/Debug/net8.0/Лабы прога 3 сем.pdb
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/Лабы прога 3 сем.GeneratedMSBuildEditorConfig.editorconfig
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/Лабы прога 3 сем.AssemblyInfoInputs.cache
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/Лабы прога 3 сем.AssemblyInfo.cs
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/Лабы прога 3 сем.csproj.CoreCompileInputs.cache
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/Лабы прога 3 сем.dll
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/refint/Лабы прога 3 сем.dll
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/Лабы прога 3 сем.pdb
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/Лабы прога 3 сем.genruntimeconfig.cache
+/Users/baben/Desktop/2Лаба3Сем/obj/Debug/net8.0/ref/Лабы прога 3 сем.dll
